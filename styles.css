@@ -1,0 +1,90 @@
+*{
+    font-family:'Segoe UI';
+}
+
+body {
+    margin : 0px;
+    padding: 0px;
+    background-color: #0a1935e5;
+    color: rgb(255, 255, 255);
+}
+
+img {
+    border-radius: 25px;
+ }
+
+.nav-link , .nav-item, .nav-link, .navbar-brand , .navbar , .navbar-nav , .navitem-dropdown , .nav-link-dropdown , header {
+    background-color: #ffffff;
+    color: #0a1935e5;
+    text-align: center;
+
+}
+
+p {
+    color: rgb(255, 255, 255);
+    background-color: #0a1935e5;
+    text-decoration: none;
+}
+
+
+h1 {
+    text-align: center;
+    border-width: 0px;
+    padding-block: 100px;
+    background-color:#0a1935e5;
+    color: rgba(248, 211, 3, 1);
+}
+h3{
+    text-align: left;
+    border-width: 0px;
+    padding-block: 50px;
+}
+
+footer {
+    background-color: #0a1935e5;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: small;
+    padding: 5px;
+    position: relative;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+.weather-panel {
+    background: linear-gradient(135deg, rgba(255, 193, 7, 0.15), rgba(10, 25, 53, 0.95));
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.weather-app .form-label,
+.weather-app h4,
+.forecast-card h5,
+.weather-status {
+    color: rgb(255, 255, 255);
+    background: transparent;
+}
+
+.weather-app p,
+.forecast-card p {
+    background: transparent;
+    margin-bottom: 0.6rem;
+}
+
+.forecast-card {
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+.weather-status-info {
+    color: #ffe082;
+}
+
+.weather-status-success {
+    color: #b9f6ca;
+}
+
+.weather-status-error {
+    color: #ff8a80;
+}
